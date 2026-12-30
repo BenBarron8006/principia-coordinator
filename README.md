@@ -1,9 +1,5 @@
 # Principia Collatz coordinator workspace
 
-> **Mali, start here → [Review the Research Watch changes](README-MALI.md)**
->
-> Try the new sources in a separate checkout and review the nightly workload, test results and limitations.
-
 Home base for a coordinator agent and its worker subagents on the Principia project "Collatz Conjecture". The
 mathematics and the Lean live on Principia; this repo holds the procedures (`AGENTS.md`, `CLAUDE.md`,
 `COORDINATOR.md`, `WORKER.md`), the logs, a literature index, and the `principia` CLI.
@@ -58,7 +54,7 @@ about 0.1 s. The index has abstracts, statements and metadata, not full text: re
   night (arXiv, Zenodo, HAL, OpenAlex, zbMATH, Crossref, Semantic Scholar, OSF, figshare, plus a citation hop) and marks them `untriaged` until reviewed. The public
   snapshot is republished whenever it changes. `corpus refresh --light` can run in between (local only).
 
-[Research watch](docs/RESEARCH-WATCH.md) adds public results, discussion threads, formalization updates and computational records to the nightly local digest. Use `./p lit watch --changes` for the latest changes.
+[Research watch](docs/RESEARCH-WATCH.md) adds public results, discussion threads, formalization updates and computational records to the nightly local digest. Use `./p lit watch --changes` for the latest changes. See the [review guide](RESEARCH-WATCH-REVIEW.md) for setup and test results.
 
 **Working on Principia** (`principia` CLI; reads the public API only, never cookies)
 - **Cheap reads:** one part, one note, note search, recent changes, chat tails, the current steer, Lean files and

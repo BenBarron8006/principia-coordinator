@@ -1,6 +1,6 @@
-# Mali’s review guide to Research Watch
+# Research Watch review guide
 
-Mali, this fork extends Farmhand’s nightly refresh to catch work that can appear before a paper does. Two examples are a failed Collatz strategy on Left to Solve and a change to a Goldbach proof dependency.
+This fork extends Farmhand’s nightly refresh to catch work that can appear before a paper does. Two examples are a failed Collatz strategy on Left to Solve and a change to a Goldbach proof dependency.
 
 **Should these checks run during every full refresh or be opt-in?** The fork currently includes them by default. It leaves the lighter refresh, prior-art ranking and public dataset unchanged.
 
