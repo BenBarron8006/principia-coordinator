@@ -2,7 +2,7 @@
 
   principia prior --sweep [--since ISO | --since-last] [--min-score S] [--authors all|others|mali]
                           [--out FILE] [--resume] [--order IDS_FILE [--only-listed]] [--jargon on|off]
-                          [--keep-offtopic] [--with-project] [--show-filtered] [--workers 1|2]
+                          [--keep-offtopic] [--with-project] [--show-filtered] [--workers 1-4]
 
 --jargon off: skip the second (jargon-translated) pass; default on: each note is ranked raw and with project terms swapped for
 outside terms (principia/jargon.py, from docs/ROSETTA.md), the better score kept, column `pass` = raw|jargon.
@@ -437,7 +437,7 @@ def main(argv):
         elif a == "--order":
             o["order"] = [l.split()[0] for l in open(next(it)) if l.strip() and not l.startswith("#")]
         elif a == "--workers":
-            o["workers"] = max(1, min(2, int(next(it, 1))))
+            o["workers"] = max(1, min(4, int(next(it, 1))))  # shared CPU: at most 4
         elif a == "--jargon":
             o["jargon"] = next(it, "on") != "off"
         elif a == "--with-project":
