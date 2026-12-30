@@ -1,6 +1,6 @@
 # New in the corpus, by week
 
-Generated 2026-12-30 by `work/corpus/new_digest.py` (3138 papers; no LLM). Dates are when we first saw the paper, not publication dates. Gist = first sentence of the paper's own abstract. Tier: refereed / preprint + machine-checked artifacts / preprint / claims full proof or disproof (a labelled claim, not a verdict). **core** = cites or is cited by a seed paper in graph.tsv. Most 2026 deposits are unrefereed.
+Generated 2026-12-30 by `work/corpus/new_digest.py` (3140 papers; no LLM). Dates are when we first saw the paper, not publication dates. Gist = first sentence of the paper's own abstract. Tier: refereed / preprint + machine-checked artifacts / preprint / claims full proof or disproof (a labelled claim, not a verdict). **core** = cites or is cited by a seed paper in graph.tsv. Most 2026 deposits are unrefereed.
 
 ## Week of 2026-12-28 (117 papers; 4 more without a Collatz-type term in title or abstract not listed)
 
@@ -228,7 +228,7 @@ Generated 2026-12-30 by `work/corpus/new_digest.py` (3138 papers; no LLM). Dates
 - **A Proof of the Collatz Conjecture: Universality via Modular Partitioning** — James Rock (2026), added 2026-12-29. [https://doi.org/10.5281/zenodo.21114136](https://doi.org/10.5281/zenodo.21114136)  *claims full proof/disproof* · **core**
   We introduce a new methodology: Exhaustive Modular Partitioning.
 
-## Week of 2026-12-21 (74 papers; 12 more without a Collatz-type term in title or abstract not listed)
+## Week of 2026-12-21 (76 papers; 12 more without a Collatz-type term in title or abstract not listed)
 
 - **Sets in {1,…,N}, N≥15, with no subset summing to a given odd t∈[N+6,2N−1] have at most ⌊N/2⌋ elements (Lean-verified)** — Aditya Reddy Pullagurla (2026), added 2026-12-24. [https://doi.org/10.5281/zenodo.25423404](https://doi.org/10.5281/zenodo.25423404)  *preprint + machine-checked artifacts*
   For positive integers $N$ and $t$ let $F(N,t)$ be the largest size of a set $A\subseteq\{1,\dots,N\}$ such that $t$ is not a sum of distinct elements of $A$.
@@ -262,6 +262,8 @@ Generated 2026-12-30 by `work/corpus/new_digest.py` (3138 papers; no LLM). Dates
   English research edition of the Collatz Conjecture Research Project (codexpaw).
 - **Primitive Fourier Energy of the 3-Adic Syracuse Law: A Stopped-Shell Approach to Boundedness and Superpolynomial Convergence** — Joshua Farrior, Eldar Sultanow (2026), added 2026-12-23. [https://doi.org/10.20944/preprints202612.2413.v1](https://doi.org/10.20944/preprints202612.2413.v1)  *preprint + machine-checked artifacts*
   The 3-adic Syracuse law plays a central role in Tao's logarithmic-density theorem for Collatz orbits.
+- **Effective bounds for Collatz cycles with five or six rotation mismatches** — Sami Gashi (2026), added 2026-12-23. [https://hexagonmath.org/2612.05621](https://hexagonmath.org/2612.05621)  *preprint + machine-checked artifacts*
+  Record the number of halvings between each pair of successive odd inputs in a positive Collatz cycle.
 - **Finite observations and live return chains in Collatz dynamics** — Aleksei Novgorodtsev (2026), added 2026-12-23. [https://doi.org/10.5281/zenodo.25517248](https://doi.org/10.5281/zenodo.25517248)  *preprint* · **core**
   We study first returns of the shortcut Collatz map to even positive integers x for which 3^B divides x + 1.
 - **Five walls for the Collatz conjecture: a formal statement of what a proof must cross** — Ngoc Anh Khoa Doan (2026), added 2026-12-23. [https://doi.org/10.5281/zenodo.25523699](https://doi.org/10.5281/zenodo.25523699)  *preprint* · **core**
@@ -291,6 +293,8 @@ Generated 2026-12-30 by `work/corpus/new_digest.py` (3138 papers; no LLM). Dates
   I prove that every set A of positive integers with T^(−1)(A) = A, where T is the 3x+1 shortcut map, satisfies sup_θ |∑_{n≤N} (1_A(n) − d_N) e(θn)| = o(N), where d_N is the proportion of A in [1,N].
 - **On the Unity of the Triadic Collatz Systems** — Michael Spencer (2026), added 2026-12-23. [https://doi.org/10.5281/zenodo.25520389](https://doi.org/10.5281/zenodo.25520389)  *preprint* · **core**
   This paper approaches the Collatz conjecture through the entire family of scaled systems 3n + 3^x, simultaneously utilizing every integer scale as part of a unified arithmetic structure.
+- **On Dyadic Coalescence Classes and Terminal-Vector Ticker Tapes of the Collatz Map** — Karl Frinkle (2026), added 2026-12-23. [https://hexagonmath.org/2612.03291](https://hexagonmath.org/2612.03291)  *preprint*
+  We study synchronous coalescence under the ordinary Collatz map through affine states indexed by dyadic residue classes.
 - **A rotating-cut method and a new lower bound for the length of Collatz cycles** — P. Levchenko (2026), added 2026-12-22. [https://doi.org/10.5281/zenodo.25451873](https://doi.org/10.5281/zenodo.25451873)  *preprint + machine-checked artifacts* · **core**
   Every nontrivial positive Collatz cycle has at least 11,571,718,688,839 odd terms and 18,340,740,190,704 shortcut steps.
 - **Machine-Checked Formalization of Collatz Syracuse Contraction (collatz_conjecture_up_to_200) in Pure Lean 4** — Ivan Antsipau (2026), added 2026-12-22. [https://doi.org/10.5281/zenodo.25461085](https://doi.org/10.5281/zenodo.25461085)  *preprint + machine-checked artifacts*
@@ -742,16 +746,7 @@ Generated 2026-12-30 by `work/corpus/new_digest.py` (3138 papers; no LLM). Dates
 
 ## New GitHub repos
 
-Polled 2026-12-30 (since 2026-12-18); top 10 of 200 by a noise score (Lean files, paper links, README length, stars). Mostly noise; unvetted.
+Polled 2026-12-30 (since 2025-06-01); top 1 of 1 by a noise score (Lean files, paper links, README length, stars). Mostly noise; unvetted.
 
-- [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool) score 99.0, *166, Lean, Apache-2.0, pushed 2026-12-29, 200+ Lean files, README 7596 chars, links doi:10.5281/zenodo.20513444, doi:10.48550/arxiv.2609.25199
-- [anotb/collatz-density](https://github.com/anotb/collatz-density) score 88.0, *3, Lean, Apache-2.0, pushed 2026-12-28, 170 Lean files, README 13617 chars, links doi:10.1007/s11227-025-07337-0, arxiv:2502.00948
-- [Sultanow/collatz](https://github.com/Sultanow/collatz) score 86.8, *2, Jupyter Notebook, CC-BY-4.0, pushed 2026-12-28, 43 Lean files, README 5709 chars, links doi:10.25932/publishup-48214, doi:10.34646/thn/ohmdok-620
-- [mathdiscoveries/the-ouroboros-conjecture](https://github.com/mathdiscoveries/the-ouroboros-conjecture) score 86.8, *2, Lean, Apache-2.0, pushed 2026-12-28, 130 Lean files, README 19761 chars, links doi:10.4064/aa-30-3-241-252, doi:10.4064/aa-43-2-167-175
-- [BenFrohman/collatz-teaming-lemma](https://github.com/BenFrohman/collatz-teaming-lemma) score 85.0, *1, Lean, Apache-2.0, pushed 2026-12-29, 32 Lean files, README 10326 chars, links doi:10.5281/zenodo.24451077, doi:10.5281/zenodo.23629485
-- [FullAfterburner/Collatz-Runyan-Framework](https://github.com/FullAfterburner/Collatz-Runyan-Framework) score 85.0, *1, HTML, NOASSERTION, pushed 2026-12-27, 200+ Lean files, README 10090 chars, links doi:10.5281/zenodo.23107050, doi:10.5281/zenodo.24633224
-- [IgnatiusPang/collatz-lean4-draft-manuscripts](https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts) score 85.0, *1, Lean, NOASSERTION, pushed 2026-12-27, 200+ Lean files, README 11732 chars, links doi:10.5281/zenodo.24750297, doi:10.5281/zenodo.24750298
-- [druud/Collatz-but-stop-at-the-drop](https://github.com/druud/Collatz-but-stop-at-the-drop) score 85.0, *1, Lean, MIT, pushed 2026-12-23, 200+ Lean files, README 5171 chars, links doi:10.5281/zenodo.23631043, doi:10.5281/zenodo.23631546
-- [gengyoubo/collatzresearch](https://github.com/gengyoubo/collatzresearch) score 85.0, *1, Lean, none, pushed 2026-12-29, 119 Lean files, README 41604 chars, links doi:10.5281/zenodo.23498095）：, doi:10.1016/j.disc.2025.114812
-- [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) score 83.0, *1588, Lean, Apache-2.0, pushed 2026-12-29, 200+ Lean files, README 7410 chars, links arxiv:2605.13171
+- [venturas55/collatz](https://github.com/venturas55/collatz) score 8.0, *0, HTML, none, pushed 2025-06-01, 0 Lean files, README 9 chars
 
