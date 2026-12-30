@@ -2,6 +2,8 @@
 
 usage: principia lit <source> <query> [--n N] [--json] [--short|--brief] [--no-enrich] [--refresh] [options]
        principia lit all <query>          fan-out over the literature sources, merged, deduped by DOI/arXiv id
+       principia lit watch [query] [--source NAME] [--sync] [--status] [--changes] [--since YYYY-MM-DD] [--json]
+                                          nightly research leads, local search by default (docs/RESEARCH-WATCH.md)
        principia lit local <query>        our own corpus only (no network): work/library summaries and paper
                                           texts, work/ memos and fetched Lean, log/notes_cache (Principia notes)
        principia lit cache <query>        earlier API results in log/lit_cache matching the query's words
