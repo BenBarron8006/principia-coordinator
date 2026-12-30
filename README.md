@@ -1,5 +1,9 @@
 # Principia Collatz coordinator workspace
 
+> **Mali, start here → [Review the Research Watch changes](README-MALI.md)**
+>
+> Try the new sources in a separate checkout and review the nightly workload, test results and limitations.
+
 Home base for a coordinator agent and its worker subagents on the Principia project "Collatz Conjecture". The
 mathematics and the Lean live on Principia; this repo holds the procedures (`AGENTS.md`, `CLAUDE.md`,
 `COORDINATOR.md`, `WORKER.md`), the logs, a literature index, and the `principia` CLI.
